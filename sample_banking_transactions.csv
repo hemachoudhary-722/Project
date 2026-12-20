@@ -1,0 +1,421 @@
+Transaction_ID,Date,Customer_ID,Account_ID,Branch,Account_Type,Transaction_Type,Direction,Amount,Balance,Channel,Status
+TXN-00001,2025-01-01,CUST-0105,ACC-0041,Mumbai Fort,Savings,Deposit,Credit,3041.78,72263.87,Mobile,Successful
+TXN-00002,2025-01-02,CUST-0102,ACC-0104,Nagpur Main,Savings,Bill Payment,Debit,2906.9,170208.97,Mobile,Successful
+TXN-00003,2025-01-03,CUST-0119,ACC-0071,Pune Central,Savings,Bill Payment,Debit,6183.08,10582.21,ATM,Successful
+TXN-00004,2025-01-04,CUST-0014,ACC-0150,Mumbai Fort,Current,Transfer,Debit,5764.51,135322.48,Branch,Successful
+TXN-00005,2025-01-06,CUST-0110,ACC-0026,Mumbai Fort,Savings,Transfer,Debit,1339.49,47483.85,Mobile,Successful
+TXN-00006,2025-01-07,CUST-0009,ACC-0024,Pune Central,Salary,UPI Payment,Debit,2436.8,156189.68,Mobile,Successful
+TXN-00007,2025-01-08,CUST-0059,ACC-0074,Pune Central,Savings,Deposit,Credit,1097.86,134673.13,Branch,Successful
+TXN-00008,2025-01-10,CUST-0074,ACC-0081,Mumbai Fort,Savings,Bill Payment,Debit,1842.14,159598.37,Internet Banking,Successful
+TXN-00009,2025-01-11,CUST-0045,ACC-0110,Pune Central,Current,Withdrawal,Debit,1119.01,40042.58,Branch,Successful
+TXN-00010,2025-01-12,CUST-0019,ACC-0065,Pune Central,Salary,Deposit,Credit,6608.13,96335.76,Internet Banking,Successful
+TXN-00011,2025-01-14,CUST-0024,ACC-0146,Mumbai Fort,Savings,Transfer,Debit,2418.63,140599.68,Internet Banking,Successful
+TXN-00012,2025-01-15,CUST-0103,ACC-0076,Pune Central,Savings,UPI Payment,Debit,1518.65,45357.4,Branch,Successful
+TXN-00013,2025-01-16,CUST-0040,ACC-0021,Nashik Road,Savings,Bill Payment,Debit,4698.01,42688.22,Branch,Successful
+TXN-00014,2025-01-17,CUST-0039,ACC-0019,Pune Central,Savings,Bill Payment,Debit,318.46,6352.01,Internet Banking,Successful
+TXN-00015,2025-01-19,CUST-0115,ACC-0155,Mumbai Fort,Savings,Bill Payment,Debit,360.94,172594.98,ATM,Successful
+TXN-00016,2025-01-20,CUST-0018,ACC-0022,Mumbai Fort,Savings,Bill Payment,Debit,3417.52,128238.01,Mobile,Successful
+TXN-00017,2025-01-21,CUST-0114,ACC-0151,Nagpur Main,Savings,Transfer,Debit,1897.66,114947.52,Internet Banking,Successful
+TXN-00018,2025-01-23,CUST-0115,ACC-0045,Nashik Road,Savings,Deposit,Credit,2209.14,134303.06,ATM,Successful
+TXN-00019,2025-01-24,CUST-0075,ACC-0015,Nagpur Main,Salary,UPI Payment,Debit,625.71,96392.91,Internet Banking,Successful
+TXN-00020,2025-01-25,CUST-0021,ACC-0049,Mumbai Fort,Savings,Transfer,Credit,1774.75,86489.89,ATM,Successful
+TXN-00021,2025-01-27,CUST-0020,ACC-0098,Mumbai Fort,Savings,Transfer,Credit,8980.47,81741.51,Internet Banking,Successful
+TXN-00022,2025-01-28,CUST-0036,ACC-0069,Mumbai Fort,Savings,Withdrawal,Debit,3495.95,115818.4,Mobile,Successful
+TXN-00023,2025-01-29,CUST-0072,ACC-0125,Nagpur Main,Savings,Deposit,Credit,2070.96,37473.99,Branch,Successful
+TXN-00024,2025-01-30,CUST-0020,ACC-0098,Nagpur Main,Savings,UPI Payment,Debit,1272.52,160018.48,ATM,Successful
+TXN-00025,2025-02-01,CUST-0057,ACC-0064,Nagpur Main,Current,Bill Payment,Debit,1318.62,146397.8,ATM,Successful
+TXN-00026,2025-02-02,CUST-0015,ACC-0101,Nagpur Main,Current,Bill Payment,Debit,329.19,63897.1,ATM,Successful
+TXN-00027,2025-02-03,CUST-0067,ACC-0155,Nashik Road,Salary,Transfer,Debit,2221.89,104781.76,Internet Banking,Successful
+TXN-00028,2025-02-05,CUST-0003,ACC-0066,Nashik Road,Salary,UPI Payment,Debit,3555.98,26673.37,ATM,Pending
+TXN-00029,2025-02-06,CUST-0088,ACC-0025,Nagpur Main,Salary,Transfer,Debit,512.6,175063.81,Internet Banking,Successful
+TXN-00030,2025-02-07,CUST-0007,ACC-0065,Mumbai Fort,Salary,Transfer,Credit,1065.15,162666.34,ATM,Successful
+TXN-00031,2025-02-09,CUST-0025,ACC-0134,Mumbai Fort,Savings,Transfer,Debit,716.25,166058.7,Mobile,Successful
+TXN-00032,2025-02-10,CUST-0022,ACC-0035,Nagpur Main,Savings,Withdrawal,Debit,835.24,60791.1,Internet Banking,Successful
+TXN-00033,2025-02-11,CUST-0104,ACC-0151,Mumbai Fort,Savings,Deposit,Credit,1887.08,31690.55,Mobile,Successful
+TXN-00034,2025-02-12,CUST-0007,ACC-0094,Pune Central,Savings,Transfer,Credit,341.2,39301.33,ATM,Successful
+TXN-00035,2025-02-14,CUST-0054,ACC-0096,Nashik Road,Savings,UPI Payment,Debit,2955.48,17565.25,Internet Banking,Successful
+TXN-00036,2025-02-15,CUST-0074,ACC-0051,Mumbai Fort,Current,Deposit,Credit,3304.64,22939.75,Internet Banking,Successful
+TXN-00037,2025-02-16,CUST-0064,ACC-0147,Nagpur Main,Savings,UPI Payment,Debit,1478.99,14227.86,Internet Banking,Pending
+TXN-00038,2025-02-18,CUST-0085,ACC-0006,Nagpur Main,Savings,UPI Payment,Debit,248.5,178183.42,ATM,Successful
+TXN-00039,2025-02-19,CUST-0100,ACC-0048,Mumbai Fort,Savings,Withdrawal,Debit,814.74,14719.3,Internet Banking,Successful
+TXN-00040,2025-02-20,CUST-0049,ACC-0067,Nashik Road,Savings,Bill Payment,Debit,4848.0,25158.76,ATM,Successful
+TXN-00041,2025-02-22,CUST-0103,ACC-0076,Nagpur Main,Savings,Deposit,Credit,195.9,149164.95,Branch,Successful
+TXN-00042,2025-02-23,CUST-0040,ACC-0076,Nashik Road,Current,Bill Payment,Debit,1369.2,105072.88,Branch,Successful
+TXN-00043,2025-02-24,CUST-0123,ACC-0024,Pune Central,Savings,Bill Payment,Debit,703.45,139733.47,Mobile,Successful
+TXN-00044,2025-02-25,CUST-0063,ACC-0036,Nashik Road,Current,Withdrawal,Debit,3441.48,114117.79,ATM,Successful
+TXN-00045,2025-02-27,CUST-0092,ACC-0016,Nashik Road,Savings,Deposit,Credit,1053.54,158968.25,ATM,Successful
+TXN-00046,2025-02-28,CUST-0109,ACC-0092,Nashik Road,Savings,UPI Payment,Debit,2497.79,115466.45,ATM,Successful
+TXN-00047,2025-03-01,CUST-0099,ACC-0056,Pune Central,Savings,Transfer,Debit,2842.3,94699.33,ATM,Successful
+TXN-00048,2025-03-03,CUST-0106,ACC-0090,Mumbai Fort,Current,UPI Payment,Debit,7855.59,128725.82,Branch,Successful
+TXN-00049,2025-03-04,CUST-0067,ACC-0094,Nagpur Main,Current,Bill Payment,Debit,1537.09,81359.61,Mobile,Successful
+TXN-00050,2025-03-05,CUST-0006,ACC-0112,Pune Central,Savings,Bill Payment,Debit,2442.64,63272.39,Mobile,Successful
+TXN-00051,2025-03-07,CUST-0062,ACC-0087,Mumbai Fort,Salary,Bill Payment,Debit,551.12,84975.96,Internet Banking,Failed
+TXN-00052,2025-03-08,CUST-0023,ACC-0104,Mumbai Fort,Savings,Deposit,Credit,4685.98,31793.97,ATM,Successful
+TXN-00053,2025-03-09,CUST-0111,ACC-0094,Pune Central,Salary,Withdrawal,Debit,983.97,143688.05,Branch,Failed
+TXN-00054,2025-03-10,CUST-0030,ACC-0104,Pune Central,Savings,Transfer,Debit,1154.47,48035.62,Branch,Successful
+TXN-00055,2025-03-12,CUST-0029,ACC-0099,Mumbai Fort,Savings,Transfer,Credit,1776.15,28905.38,Branch,Successful
+TXN-00056,2025-03-13,CUST-0031,ACC-0051,Nagpur Main,Current,Deposit,Credit,517.85,45473.88,ATM,Successful
+TXN-00057,2025-03-14,CUST-0080,ACC-0040,Pune Central,Savings,Transfer,Credit,2171.16,151809.52,ATM,Successful
+TXN-00058,2025-03-16,CUST-0071,ACC-0126,Mumbai Fort,Savings,Deposit,Credit,3920.49,60440.93,Internet Banking,Successful
+TXN-00059,2025-03-17,CUST-0118,ACC-0055,Pune Central,Savings,Bill Payment,Debit,2285.52,123959.9,Internet Banking,Successful
+TXN-00060,2025-03-18,CUST-0052,ACC-0088,Nashik Road,Savings,Bill Payment,Debit,507.19,154369.12,ATM,Successful
+TXN-00061,2025-03-20,CUST-0036,ACC-0032,Mumbai Fort,Current,UPI Payment,Debit,1637.54,15377.42,Branch,Failed
+TXN-00062,2025-03-21,CUST-0007,ACC-0069,Nagpur Main,Current,Bill Payment,Debit,3273.53,138056.86,Internet Banking,Successful
+TXN-00063,2025-03-22,CUST-0001,ACC-0085,Nashik Road,Current,Withdrawal,Debit,402.47,56418.29,Mobile,Successful
+TXN-00064,2025-03-23,CUST-0047,ACC-0100,Nagpur Main,Savings,UPI Payment,Debit,765.24,40167.09,Internet Banking,Successful
+TXN-00065,2025-03-25,CUST-0115,ACC-0084,Nashik Road,Savings,Transfer,Credit,3645.45,124468.91,ATM,Successful
+TXN-00066,2025-03-26,CUST-0065,ACC-0058,Mumbai Fort,Savings,Withdrawal,Debit,2244.14,163898.7,Internet Banking,Successful
+TXN-00067,2025-03-27,CUST-0111,ACC-0153,Nagpur Main,Savings,UPI Payment,Debit,2513.87,54160.93,Branch,Successful
+TXN-00068,2025-03-29,CUST-0013,ACC-0082,Mumbai Fort,Savings,Withdrawal,Debit,8003.19,103036.83,Internet Banking,Successful
+TXN-00069,2025-03-30,CUST-0012,ACC-0129,Nagpur Main,Salary,Deposit,Credit,2630.27,53235.39,Mobile,Successful
+TXN-00070,2025-03-31,CUST-0104,ACC-0118,Nagpur Main,Salary,Transfer,Debit,3060.43,100439.98,Mobile,Successful
+TXN-00071,2025-04-02,CUST-0014,ACC-0089,Nashik Road,Current,Bill Payment,Debit,15813.14,112502.37,Internet Banking,Successful
+TXN-00072,2025-04-03,CUST-0007,ACC-0141,Nashik Road,Savings,Deposit,Credit,1523.79,110444.87,Branch,Successful
+TXN-00073,2025-04-04,CUST-0051,ACC-0021,Mumbai Fort,Savings,Transfer,Debit,954.98,112803.03,Branch,Successful
+TXN-00074,2025-04-05,CUST-0115,ACC-0147,Nagpur Main,Savings,Deposit,Credit,2545.89,25611.74,Mobile,Successful
+TXN-00075,2025-04-07,CUST-0086,ACC-0136,Nashik Road,Savings,Bill Payment,Debit,2568.8,125296.97,Mobile,Successful
+TXN-00076,2025-04-08,CUST-0013,ACC-0081,Nagpur Main,Savings,Transfer,Credit,1186.34,121942.94,Internet Banking,Successful
+TXN-00077,2025-04-09,CUST-0104,ACC-0117,Mumbai Fort,Savings,Withdrawal,Debit,791.62,123341.98,ATM,Failed
+TXN-00078,2025-04-11,CUST-0105,ACC-0083,Nagpur Main,Savings,Withdrawal,Debit,11474.42,14721.59,Branch,Successful
+TXN-00079,2025-04-12,CUST-0100,ACC-0043,Mumbai Fort,Salary,Transfer,Credit,2348.37,81260.73,ATM,Successful
+TXN-00080,2025-04-13,CUST-0112,ACC-0128,Pune Central,Savings,Bill Payment,Debit,1006.44,74512.77,ATM,Successful
+TXN-00081,2025-04-15,CUST-0030,ACC-0040,Pune Central,Salary,UPI Payment,Debit,3762.14,16978.0,Mobile,Successful
+TXN-00082,2025-04-16,CUST-0122,ACC-0050,Nashik Road,Savings,Transfer,Debit,1656.87,41192.68,Internet Banking,Pending
+TXN-00083,2025-04-17,CUST-0040,ACC-0083,Mumbai Fort,Savings,Deposit,Credit,1476.89,80211.83,Internet Banking,Successful
+TXN-00084,2025-04-18,CUST-0100,ACC-0134,Pune Central,Savings,UPI Payment,Debit,2835.06,134108.78,Mobile,Successful
+TXN-00085,2025-04-20,CUST-0072,ACC-0062,Mumbai Fort,Savings,Bill Payment,Debit,643.22,43815.58,ATM,Successful
+TXN-00086,2025-04-21,CUST-0097,ACC-0079,Nashik Road,Savings,Bill Payment,Debit,2397.31,149610.36,Branch,Successful
+TXN-00087,2025-04-22,CUST-0078,ACC-0007,Mumbai Fort,Savings,Deposit,Credit,8352.9,98924.99,ATM,Successful
+TXN-00088,2025-04-24,CUST-0080,ACC-0019,Nagpur Main,Salary,Withdrawal,Debit,2625.28,137235.27,Branch,Successful
+TXN-00089,2025-04-25,CUST-0077,ACC-0009,Nagpur Main,Savings,Bill Payment,Debit,1338.13,85851.24,ATM,Successful
+TXN-00090,2025-04-26,CUST-0097,ACC-0012,Nashik Road,Savings,UPI Payment,Debit,1205.1,90606.17,Mobile,Successful
+TXN-00091,2025-04-28,CUST-0092,ACC-0139,Nagpur Main,Savings,Transfer,Credit,1302.09,112119.91,ATM,Successful
+TXN-00092,2025-04-29,CUST-0017,ACC-0134,Mumbai Fort,Savings,UPI Payment,Debit,1475.61,167142.75,Branch,Successful
+TXN-00093,2025-04-30,CUST-0103,ACC-0131,Pune Central,Savings,UPI Payment,Debit,1336.43,89288.55,Mobile,Successful
+TXN-00094,2025-05-01,CUST-0067,ACC-0009,Pune Central,Savings,Withdrawal,Debit,3763.29,95865.37,Internet Banking,Successful
+TXN-00095,2025-05-03,CUST-0041,ACC-0013,Nagpur Main,Salary,UPI Payment,Debit,451.89,108956.46,Mobile,Successful
+TXN-00096,2025-05-04,CUST-0064,ACC-0045,Nagpur Main,Current,Withdrawal,Debit,3603.28,133146.45,Mobile,Successful
+TXN-00097,2025-05-05,CUST-0120,ACC-0090,Nashik Road,Current,Withdrawal,Debit,1334.42,14325.28,Branch,Successful
+TXN-00098,2025-05-07,CUST-0107,ACC-0054,Pune Central,Savings,Bill Payment,Debit,2444.41,93550.21,Branch,Successful
+TXN-00099,2025-05-08,CUST-0104,ACC-0078,Mumbai Fort,Savings,Bill Payment,Debit,733.93,87464.1,ATM,Successful
+TXN-00100,2025-05-09,CUST-0058,ACC-0028,Pune Central,Salary,Deposit,Credit,5233.86,166020.77,ATM,Successful
+TXN-00101,2025-05-11,CUST-0098,ACC-0117,Pune Central,Savings,UPI Payment,Debit,4897.64,89590.92,Mobile,Successful
+TXN-00102,2025-05-12,CUST-0048,ACC-0050,Pune Central,Savings,Deposit,Credit,3895.87,85095.22,Branch,Successful
+TXN-00103,2025-05-13,CUST-0086,ACC-0011,Nashik Road,Savings,UPI Payment,Debit,538.18,173252.7,ATM,Successful
+TXN-00104,2025-05-14,CUST-0080,ACC-0119,Pune Central,Current,Deposit,Credit,3509.74,81927.9,Mobile,Successful
+TXN-00105,2025-05-16,CUST-0031,ACC-0144,Nagpur Main,Savings,Bill Payment,Debit,2499.6,33787.87,ATM,Successful
+TXN-00106,2025-05-17,CUST-0034,ACC-0003,Mumbai Fort,Current,Bill Payment,Debit,500.59,40219.53,Internet Banking,Successful
+TXN-00107,2025-05-18,CUST-0008,ACC-0070,Mumbai Fort,Current,Bill Payment,Debit,1773.24,18490.98,ATM,Successful
+TXN-00108,2025-05-20,CUST-0018,ACC-0132,Nashik Road,Savings,Bill Payment,Debit,2420.25,1601.41,Internet Banking,Successful
+TXN-00109,2025-05-21,CUST-0054,ACC-0113,Nagpur Main,Salary,Transfer,Credit,2821.04,78602.3,ATM,Successful
+TXN-00110,2025-05-22,CUST-0060,ACC-0137,Mumbai Fort,Savings,Bill Payment,Debit,2083.51,138809.8,Mobile,Successful
+TXN-00111,2025-05-24,CUST-0021,ACC-0067,Pune Central,Savings,Withdrawal,Debit,2282.41,132423.76,ATM,Successful
+TXN-00112,2025-05-25,CUST-0052,ACC-0060,Pune Central,Savings,Bill Payment,Debit,5877.51,7238.61,ATM,Successful
+TXN-00113,2025-05-26,CUST-0075,ACC-0113,Nagpur Main,Salary,Transfer,Credit,4821.44,103241.95,Mobile,Successful
+TXN-00114,2025-05-27,CUST-0029,ACC-0025,Pune Central,Savings,Transfer,Debit,182.43,29039.54,Branch,Successful
+TXN-00115,2025-05-29,CUST-0042,ACC-0039,Nashik Road,Savings,Transfer,Debit,1402.55,169482.12,ATM,Successful
+TXN-00116,2025-05-30,CUST-0046,ACC-0096,Mumbai Fort,Savings,Transfer,Credit,1584.9,31374.65,Branch,Successful
+TXN-00117,2025-05-31,CUST-0063,ACC-0107,Nagpur Main,Savings,Deposit,Credit,445.11,113355.1,ATM,Successful
+TXN-00118,2025-06-02,CUST-0046,ACC-0020,Pune Central,Savings,Deposit,Credit,1949.54,59733.55,ATM,Successful
+TXN-00119,2025-06-03,CUST-0092,ACC-0081,Nagpur Main,Savings,Withdrawal,Debit,4909.89,116018.7,ATM,Successful
+TXN-00120,2025-06-04,CUST-0041,ACC-0059,Nashik Road,Savings,Deposit,Credit,758.05,75088.16,Mobile,Successful
+TXN-00121,2025-06-06,CUST-0054,ACC-0080,Mumbai Fort,Salary,Transfer,Debit,2366.39,137096.28,Branch,Failed
+TXN-00122,2025-06-07,CUST-0048,ACC-0153,Pune Central,Savings,Bill Payment,Debit,869.0,42676.22,Mobile,Successful
+TXN-00123,2025-06-08,CUST-0023,ACC-0013,Nagpur Main,Current,Bill Payment,Debit,1056.24,163183.85,Branch,Successful
+TXN-00124,2025-06-09,CUST-0086,ACC-0159,Mumbai Fort,Savings,Transfer,Debit,5895.32,90787.42,Internet Banking,Successful
+TXN-00125,2025-06-11,CUST-0030,ACC-0072,Mumbai Fort,Savings,UPI Payment,Debit,1171.4,136462.63,Internet Banking,Successful
+TXN-00126,2025-06-12,CUST-0037,ACC-0123,Mumbai Fort,Savings,Transfer,Credit,2616.96,153176.84,ATM,Successful
+TXN-00127,2025-06-13,CUST-0099,ACC-0068,Pune Central,Savings,Deposit,Credit,404.65,179790.91,ATM,Successful
+TXN-00128,2025-06-15,CUST-0118,ACC-0050,Mumbai Fort,Salary,Bill Payment,Debit,8021.29,41474.3,Internet Banking,Successful
+TXN-00129,2025-06-16,CUST-0084,ACC-0123,Pune Central,Savings,Transfer,Debit,2928.14,52710.3,ATM,Successful
+TXN-00130,2025-06-17,CUST-0114,ACC-0110,Pune Central,Savings,Bill Payment,Debit,1562.43,46202.31,ATM,Successful
+TXN-00131,2025-06-19,CUST-0106,ACC-0023,Mumbai Fort,Savings,Transfer,Debit,2865.33,48422.53,Internet Banking,Successful
+TXN-00132,2025-06-20,CUST-0060,ACC-0113,Pune Central,Current,Transfer,Credit,585.31,105466.39,Internet Banking,Failed
+TXN-00133,2025-06-21,CUST-0096,ACC-0120,Mumbai Fort,Savings,Deposit,Credit,4656.52,178843.77,Internet Banking,Successful
+TXN-00134,2025-06-22,CUST-0041,ACC-0062,Nagpur Main,Savings,Transfer,Credit,1395.23,178264.64,Mobile,Successful
+TXN-00135,2025-06-24,CUST-0058,ACC-0148,Pune Central,Salary,Bill Payment,Debit,1535.7,95529.02,Internet Banking,Successful
+TXN-00136,2025-06-25,CUST-0067,ACC-0102,Pune Central,Current,Withdrawal,Debit,1220.08,115566.36,Mobile,Successful
+TXN-00137,2025-06-26,CUST-0120,ACC-0054,Pune Central,Salary,Bill Payment,Debit,1136.24,155004.74,Branch,Successful
+TXN-00138,2025-06-28,CUST-0106,ACC-0002,Nashik Road,Savings,Deposit,Credit,3151.82,168028.62,Internet Banking,Successful
+TXN-00139,2025-06-29,CUST-0061,ACC-0108,Mumbai Fort,Savings,Withdrawal,Debit,2218.81,37889.12,Branch,Successful
+TXN-00140,2025-06-30,CUST-0081,ACC-0034,Mumbai Fort,Savings,Transfer,Debit,3045.43,95844.7,Internet Banking,Successful
+TXN-00141,2025-07-02,CUST-0026,ACC-0121,Pune Central,Salary,UPI Payment,Debit,1795.37,150161.41,ATM,Successful
+TXN-00142,2025-07-03,CUST-0100,ACC-0084,Mumbai Fort,Savings,Withdrawal,Debit,2725.92,55621.57,ATM,Successful
+TXN-00143,2025-07-04,CUST-0069,ACC-0075,Mumbai Fort,Current,Withdrawal,Debit,1293.26,80005.91,ATM,Successful
+TXN-00144,2025-07-06,CUST-0067,ACC-0027,Mumbai Fort,Savings,Transfer,Debit,10762.09,177433.37,ATM,Failed
+TXN-00145,2025-07-07,CUST-0096,ACC-0114,Nashik Road,Savings,UPI Payment,Debit,515.77,177330.84,Branch,Successful
+TXN-00146,2025-07-08,CUST-0079,ACC-0027,Nagpur Main,Current,UPI Payment,Debit,4957.96,163240.07,ATM,Successful
+TXN-00147,2025-07-09,CUST-0009,ACC-0067,Mumbai Fort,Savings,Deposit,Credit,5400.93,144023.03,Branch,Successful
+TXN-00148,2025-07-11,CUST-0036,ACC-0133,Nagpur Main,Salary,Withdrawal,Debit,914.4,49539.79,ATM,Failed
+TXN-00149,2025-07-12,CUST-0022,ACC-0147,Nashik Road,Savings,UPI Payment,Debit,10758.15,58771.74,ATM,Failed
+TXN-00150,2025-07-13,CUST-0092,ACC-0158,Mumbai Fort,Savings,Deposit,Credit,4009.38,99189.99,Mobile,Successful
+TXN-00151,2025-07-15,CUST-0005,ACC-0153,Pune Central,Savings,UPI Payment,Debit,3932.03,101598.76,Branch,Successful
+TXN-00152,2025-07-16,CUST-0026,ACC-0089,Mumbai Fort,Savings,Withdrawal,Debit,1849.03,91732.25,Internet Banking,Successful
+TXN-00153,2025-07-17,CUST-0075,ACC-0032,Nashik Road,Savings,UPI Payment,Debit,1519.63,115145.64,Internet Banking,Successful
+TXN-00154,2025-07-19,CUST-0087,ACC-0134,Pune Central,Savings,Withdrawal,Debit,1529.16,74385.66,ATM,Successful
+TXN-00155,2025-07-20,CUST-0063,ACC-0128,Nagpur Main,Savings,Transfer,Credit,2471.11,135227.59,ATM,Successful
+TXN-00156,2025-07-21,CUST-0107,ACC-0158,Mumbai Fort,Savings,Bill Payment,Debit,5546.65,61038.66,Branch,Successful
+TXN-00157,2025-07-22,CUST-0114,ACC-0104,Nagpur Main,Savings,Deposit,Credit,2090.28,60525.84,Branch,Successful
+TXN-00158,2025-07-24,CUST-0017,ACC-0023,Nashik Road,Savings,Transfer,Debit,872.05,24209.83,Mobile,Successful
+TXN-00159,2025-07-25,CUST-0119,ACC-0080,Mumbai Fort,Savings,Transfer,Debit,3496.58,35185.13,Branch,Successful
+TXN-00160,2025-07-26,CUST-0077,ACC-0072,Pune Central,Savings,Bill Payment,Debit,3777.89,153317.98,Mobile,Successful
+TXN-00161,2025-07-28,CUST-0079,ACC-0135,Nashik Road,Savings,UPI Payment,Debit,3052.53,81161.4,Mobile,Successful
+TXN-00162,2025-07-29,CUST-0012,ACC-0063,Mumbai Fort,Current,Bill Payment,Debit,3282.63,42174.4,Branch,Successful
+TXN-00163,2025-07-30,CUST-0078,ACC-0053,Pune Central,Current,Transfer,Credit,1455.72,137042.39,Mobile,Successful
+TXN-00164,2025-08-01,CUST-0090,ACC-0013,Nagpur Main,Savings,Transfer,Debit,859.89,100385.63,ATM,Successful
+TXN-00165,2025-08-02,CUST-0073,ACC-0133,Mumbai Fort,Savings,Transfer,Credit,902.75,5276.35,Branch,Successful
+TXN-00166,2025-08-03,CUST-0011,ACC-0121,Pune Central,Savings,UPI Payment,Debit,488.64,57970.52,Branch,Successful
+TXN-00167,2025-08-04,CUST-0065,ACC-0007,Mumbai Fort,Savings,Withdrawal,Debit,2185.41,33094.75,ATM,Successful
+TXN-00168,2025-08-06,CUST-0117,ACC-0069,Mumbai Fort,Savings,Deposit,Credit,1691.28,118573.31,Mobile,Successful
+TXN-00169,2025-08-07,CUST-0090,ACC-0077,Nagpur Main,Savings,Withdrawal,Debit,1271.57,50593.04,Internet Banking,Successful
+TXN-00170,2025-08-08,CUST-0018,ACC-0075,Nashik Road,Savings,Deposit,Credit,169.95,13093.0,Internet Banking,Successful
+TXN-00171,2025-08-10,CUST-0120,ACC-0147,Pune Central,Salary,Deposit,Credit,666.57,11305.9,Internet Banking,Successful
+TXN-00172,2025-08-11,CUST-0119,ACC-0024,Pune Central,Savings,Deposit,Credit,4432.29,105338.32,Branch,Successful
+TXN-00173,2025-08-12,CUST-0022,ACC-0049,Nashik Road,Savings,Bill Payment,Debit,1062.41,5377.64,ATM,Successful
+TXN-00174,2025-08-14,CUST-0100,ACC-0029,Pune Central,Current,Bill Payment,Debit,2412.63,153009.39,Internet Banking,Successful
+TXN-00175,2025-08-15,CUST-0051,ACC-0039,Mumbai Fort,Salary,Bill Payment,Debit,594.34,29238.39,ATM,Successful
+TXN-00176,2025-08-16,CUST-0074,ACC-0145,Pune Central,Savings,Transfer,Debit,5715.66,109772.09,Mobile,Failed
+TXN-00177,2025-08-17,CUST-0056,ACC-0150,Pune Central,Savings,Bill Payment,Debit,1611.27,80876.81,Internet Banking,Successful
+TXN-00178,2025-08-19,CUST-0098,ACC-0008,Nagpur Main,Savings,Deposit,Credit,2280.23,80549.0,ATM,Successful
+TXN-00179,2025-08-20,CUST-0124,ACC-0101,Pune Central,Savings,UPI Payment,Debit,11621.64,14315.79,Internet Banking,Successful
+TXN-00180,2025-08-21,CUST-0099,ACC-0038,Pune Central,Salary,Transfer,Credit,6082.38,144791.28,ATM,Successful
+TXN-00181,2025-08-23,CUST-0116,ACC-0031,Nagpur Main,Savings,UPI Payment,Debit,1414.81,160909.87,Internet Banking,Successful
+TXN-00182,2025-08-24,CUST-0118,ACC-0047,Pune Central,Current,Deposit,Credit,1124.87,3466.48,Branch,Successful
+TXN-00183,2025-08-25,CUST-0012,ACC-0031,Nagpur Main,Savings,Transfer,Credit,1393.49,33380.85,ATM,Successful
+TXN-00184,2025-08-27,CUST-0032,ACC-0078,Pune Central,Savings,Bill Payment,Debit,2718.73,162846.9,ATM,Successful
+TXN-00185,2025-08-28,CUST-0090,ACC-0159,Pune Central,Current,Transfer,Debit,1662.07,99584.61,Internet Banking,Successful
+TXN-00186,2025-08-29,CUST-0074,ACC-0094,Pune Central,Savings,Transfer,Credit,1317.91,28282.06,Mobile,Successful
+TXN-00187,2025-08-30,CUST-0007,ACC-0115,Nashik Road,Savings,Deposit,Credit,5847.36,37698.1,ATM,Successful
+TXN-00188,2025-09-01,CUST-0012,ACC-0079,Nashik Road,Salary,Withdrawal,Debit,1650.17,119307.54,ATM,Failed
+TXN-00189,2025-09-02,CUST-0065,ACC-0003,Mumbai Fort,Current,Withdrawal,Debit,11380.67,130879.8,Branch,Successful
+TXN-00190,2025-09-03,CUST-0077,ACC-0014,Pune Central,Savings,Withdrawal,Debit,1944.18,108497.69,ATM,Successful
+TXN-00191,2025-09-05,CUST-0021,ACC-0043,Pune Central,Savings,Bill Payment,Debit,7542.09,171636.99,Branch,Successful
+TXN-00192,2025-09-06,CUST-0022,ACC-0039,Nashik Road,Savings,Bill Payment,Debit,2406.32,89690.35,ATM,Successful
+TXN-00193,2025-09-07,CUST-0017,ACC-0134,Pune Central,Savings,Bill Payment,Debit,3906.39,55098.54,Mobile,Successful
+TXN-00194,2025-09-09,CUST-0071,ACC-0135,Nashik Road,Savings,Withdrawal,Debit,1012.64,86686.07,Mobile,Successful
+TXN-00195,2025-09-10,CUST-0001,ACC-0136,Nashik Road,Savings,UPI Payment,Debit,913.23,65700.43,Branch,Failed
+TXN-00196,2025-09-11,CUST-0071,ACC-0102,Nagpur Main,Salary,Deposit,Credit,2611.72,41558.24,ATM,Successful
+TXN-00197,2025-09-12,CUST-0060,ACC-0089,Mumbai Fort,Salary,Withdrawal,Debit,3987.19,9704.44,ATM,Successful
+TXN-00198,2025-09-14,CUST-0058,ACC-0104,Pune Central,Current,Deposit,Credit,1867.22,64369.93,Branch,Successful
+TXN-00199,2025-09-15,CUST-0085,ACC-0065,Mumbai Fort,Salary,Withdrawal,Debit,646.06,128486.57,ATM,Successful
+TXN-00200,2025-09-16,CUST-0065,ACC-0107,Nagpur Main,Current,UPI Payment,Debit,608.98,4791.15,ATM,Successful
+TXN-00201,2025-09-18,CUST-0091,ACC-0127,Nashik Road,Current,Withdrawal,Debit,577.26,79893.36,Mobile,Successful
+TXN-00202,2025-09-19,CUST-0095,ACC-0122,Nashik Road,Current,UPI Payment,Debit,439.62,116455.68,ATM,Successful
+TXN-00203,2025-09-20,CUST-0115,ACC-0098,Mumbai Fort,Savings,Transfer,Debit,1973.55,110457.13,Branch,Successful
+TXN-00204,2025-09-22,CUST-0100,ACC-0010,Pune Central,Savings,Bill Payment,Debit,4447.22,140131.75,Branch,Successful
+TXN-00205,2025-09-23,CUST-0065,ACC-0116,Nagpur Main,Savings,Transfer,Credit,1788.74,146177.77,Internet Banking,Successful
+TXN-00206,2025-09-24,CUST-0062,ACC-0059,Nagpur Main,Savings,Withdrawal,Debit,296.39,128539.49,Internet Banking,Successful
+TXN-00207,2025-09-25,CUST-0030,ACC-0119,Nagpur Main,Savings,Bill Payment,Debit,1552.14,19849.39,Mobile,Successful
+TXN-00208,2025-09-27,CUST-0075,ACC-0086,Nagpur Main,Savings,UPI Payment,Debit,1587.25,86291.51,ATM,Successful
+TXN-00209,2025-09-28,CUST-0018,ACC-0141,Mumbai Fort,Savings,Withdrawal,Debit,9670.15,109207.96,ATM,Successful
+TXN-00210,2025-09-29,CUST-0116,ACC-0054,Mumbai Fort,Savings,Bill Payment,Debit,563.57,45333.54,Branch,Successful
+TXN-00211,2025-10-01,CUST-0105,ACC-0149,Pune Central,Savings,Withdrawal,Debit,1322.74,9095.5,ATM,Pending
+TXN-00212,2025-10-02,CUST-0015,ACC-0135,Nagpur Main,Current,Bill Payment,Debit,7077.54,41410.87,Internet Banking,Successful
+TXN-00213,2025-10-03,CUST-0098,ACC-0053,Nashik Road,Current,Bill Payment,Debit,2591.48,82698.65,ATM,Successful
+TXN-00214,2025-10-05,CUST-0015,ACC-0077,Mumbai Fort,Savings,Transfer,Debit,2837.42,75386.56,Branch,Successful
+TXN-00215,2025-10-06,CUST-0090,ACC-0085,Nagpur Main,Savings,Bill Payment,Debit,1981.62,33035.06,Mobile,Successful
+TXN-00216,2025-10-07,CUST-0011,ACC-0123,Nashik Road,Savings,Withdrawal,Debit,2354.2,148658.17,Internet Banking,Successful
+TXN-00217,2025-10-08,CUST-0061,ACC-0110,Nagpur Main,Current,Deposit,Credit,3368.04,166735.07,Internet Banking,Successful
+TXN-00218,2025-10-10,CUST-0082,ACC-0136,Nagpur Main,Current,Deposit,Credit,946.16,37440.67,Internet Banking,Successful
+TXN-00219,2025-10-11,CUST-0091,ACC-0059,Pune Central,Savings,Transfer,Debit,3649.87,167428.77,ATM,Successful
+TXN-00220,2025-10-12,CUST-0052,ACC-0081,Mumbai Fort,Current,UPI Payment,Debit,602.81,4688.18,Mobile,Successful
+TXN-00221,2025-10-14,CUST-0115,ACC-0069,Nashik Road,Savings,Deposit,Credit,2351.23,166605.8,Branch,Successful
+TXN-00222,2025-10-15,CUST-0097,ACC-0145,Nagpur Main,Savings,Transfer,Debit,2085.98,171419.29,ATM,Successful
+TXN-00223,2025-10-16,CUST-0026,ACC-0049,Pune Central,Salary,Bill Payment,Debit,1104.3,3651.26,Internet Banking,Successful
+TXN-00224,2025-10-18,CUST-0084,ACC-0094,Mumbai Fort,Savings,Withdrawal,Debit,1775.53,137698.94,Branch,Successful
+TXN-00225,2025-10-19,CUST-0091,ACC-0020,Nashik Road,Savings,Bill Payment,Debit,1098.79,174680.98,Branch,Successful
+TXN-00226,2025-10-20,CUST-0042,ACC-0136,Nagpur Main,Savings,Withdrawal,Debit,767.12,163203.55,Internet Banking,Successful
+TXN-00227,2025-10-21,CUST-0092,ACC-0062,Pune Central,Savings,UPI Payment,Debit,1362.54,174771.76,Internet Banking,Successful
+TXN-00228,2025-10-23,CUST-0112,ACC-0055,Nashik Road,Salary,Transfer,Credit,747.56,99732.75,ATM,Successful
+TXN-00229,2025-10-24,CUST-0102,ACC-0093,Mumbai Fort,Salary,Transfer,Credit,2340.78,15450.87,Mobile,Successful
+TXN-00230,2025-10-25,CUST-0095,ACC-0080,Pune Central,Savings,Deposit,Credit,720.49,153187.37,Mobile,Successful
+TXN-00231,2025-10-27,CUST-0079,ACC-0135,Nashik Road,Savings,Transfer,Debit,3195.76,111068.34,ATM,Successful
+TXN-00232,2025-10-28,CUST-0034,ACC-0085,Mumbai Fort,Current,UPI Payment,Debit,702.62,111230.51,Branch,Successful
+TXN-00233,2025-10-29,CUST-0099,ACC-0083,Nashik Road,Savings,Deposit,Credit,1149.36,75979.77,Mobile,Successful
+TXN-00234,2025-10-31,CUST-0046,ACC-0017,Mumbai Fort,Salary,Bill Payment,Debit,1096.98,103573.79,Mobile,Successful
+TXN-00235,2025-11-01,CUST-0066,ACC-0004,Nagpur Main,Savings,Transfer,Debit,5219.29,28913.99,Branch,Successful
+TXN-00236,2025-11-02,CUST-0039,ACC-0064,Pune Central,Savings,Bill Payment,Debit,2354.85,133548.95,Internet Banking,Successful
+TXN-00237,2025-11-03,CUST-0039,ACC-0159,Nagpur Main,Current,Bill Payment,Debit,1526.32,14890.59,Mobile,Successful
+TXN-00238,2025-11-05,CUST-0020,ACC-0146,Pune Central,Savings,Transfer,Debit,2694.52,131765.87,Branch,Successful
+TXN-00239,2025-11-06,CUST-0120,ACC-0101,Nashik Road,Savings,Withdrawal,Debit,335.04,153042.65,Mobile,Successful
+TXN-00240,2025-11-07,CUST-0019,ACC-0101,Mumbai Fort,Savings,Bill Payment,Debit,1746.72,85835.66,Branch,Failed
+TXN-00241,2025-11-09,CUST-0011,ACC-0063,Mumbai Fort,Savings,Deposit,Credit,8937.5,92504.72,Internet Banking,Failed
+TXN-00242,2025-11-10,CUST-0117,ACC-0029,Pune Central,Current,Transfer,Credit,2009.97,57230.25,Internet Banking,Successful
+TXN-00243,2025-11-11,CUST-0069,ACC-0002,Nashik Road,Savings,Deposit,Credit,1908.99,174548.36,Branch,Successful
+TXN-00244,2025-11-13,CUST-0055,ACC-0054,Pune Central,Salary,Bill Payment,Debit,2803.16,132362.72,Branch,Successful
+TXN-00245,2025-11-14,CUST-0092,ACC-0051,Nashik Road,Salary,Bill Payment,Debit,3701.47,67364.46,Internet Banking,Successful
+TXN-00246,2025-11-15,CUST-0048,ACC-0031,Nashik Road,Savings,Deposit,Credit,365.78,32703.12,Branch,Successful
+TXN-00247,2025-11-16,CUST-0016,ACC-0042,Nagpur Main,Savings,Bill Payment,Debit,470.66,40694.96,ATM,Successful
+TXN-00248,2025-11-18,CUST-0091,ACC-0004,Nashik Road,Current,Transfer,Debit,2139.3,84310.13,Internet Banking,Successful
+TXN-00249,2025-11-19,CUST-0022,ACC-0097,Mumbai Fort,Salary,Bill Payment,Debit,1020.55,169748.46,Branch,Successful
+TXN-00250,2025-11-20,CUST-0069,ACC-0148,Nashik Road,Savings,Deposit,Credit,5164.79,132545.12,Internet Banking,Successful
+TXN-00251,2025-11-22,CUST-0118,ACC-0110,Nagpur Main,Savings,Deposit,Credit,1405.1,39921.01,Branch,Successful
+TXN-00252,2025-11-23,CUST-0117,ACC-0072,Mumbai Fort,Savings,Transfer,Credit,384.67,154931.66,Internet Banking,Successful
+TXN-00253,2025-11-24,CUST-0045,ACC-0067,Pune Central,Savings,Deposit,Credit,655.62,69008.79,Mobile,Successful
+TXN-00254,2025-11-26,CUST-0097,ACC-0049,Nagpur Main,Savings,Withdrawal,Debit,200.39,153532.41,Mobile,Successful
+TXN-00255,2025-11-27,CUST-0076,ACC-0023,Pune Central,Savings,Bill Payment,Debit,1499.22,44643.38,Mobile,Successful
+TXN-00256,2025-11-28,CUST-0060,ACC-0096,Nashik Road,Current,Deposit,Credit,1555.1,111930.92,Branch,Successful
+TXN-00257,2025-11-29,CUST-0018,ACC-0091,Pune Central,Current,Bill Payment,Debit,1287.46,166910.68,Branch,Successful
+TXN-00258,2025-12-01,CUST-0047,ACC-0002,Pune Central,Current,Deposit,Credit,4285.97,47534.08,Mobile,Successful
+TXN-00259,2025-12-02,CUST-0081,ACC-0067,Nagpur Main,Savings,Deposit,Credit,4716.47,125187.4,Mobile,Successful
+TXN-00260,2025-12-03,CUST-0123,ACC-0045,Pune Central,Savings,Transfer,Credit,1577.65,177735.3,Internet Banking,Successful
+TXN-00261,2025-12-05,CUST-0001,ACC-0028,Nashik Road,Current,Bill Payment,Debit,327.75,28381.79,Internet Banking,Successful
+TXN-00262,2025-12-06,CUST-0090,ACC-0112,Nashik Road,Current,Deposit,Credit,2962.61,17279.81,Branch,Successful
+TXN-00263,2025-12-07,CUST-0105,ACC-0084,Pune Central,Savings,Withdrawal,Debit,2819.42,121843.84,ATM,Failed
+TXN-00264,2025-12-09,CUST-0118,ACC-0101,Pune Central,Salary,UPI Payment,Debit,2315.81,62142.87,ATM,Successful
+TXN-00265,2025-12-10,CUST-0053,ACC-0114,Nagpur Main,Savings,UPI Payment,Debit,3964.69,14217.14,Mobile,Failed
+TXN-00266,2025-12-11,CUST-0015,ACC-0157,Nashik Road,Current,Transfer,Debit,712.04,86342.05,Mobile,Successful
+TXN-00267,2025-12-12,CUST-0034,ACC-0128,Pune Central,Savings,Transfer,Credit,9018.24,136048.07,Internet Banking,Successful
+TXN-00268,2025-12-14,CUST-0106,ACC-0099,Nagpur Main,Savings,Withdrawal,Debit,839.21,52394.35,ATM,Successful
+TXN-00269,2025-12-15,CUST-0109,ACC-0140,Mumbai Fort,Savings,Bill Payment,Debit,3292.42,61305.87,Branch,Successful
+TXN-00270,2025-12-16,CUST-0079,ACC-0076,Pune Central,Savings,Transfer,Debit,468.77,152457.34,Branch,Successful
+TXN-00271,2025-12-18,CUST-0016,ACC-0157,Nagpur Main,Savings,Withdrawal,Debit,859.02,94332.84,ATM,Successful
+TXN-00272,2025-12-19,CUST-0016,ACC-0122,Pune Central,Savings,Deposit,Credit,6082.04,151927.66,Mobile,Successful
+TXN-00273,2025-12-20,CUST-0060,ACC-0104,Nashik Road,Savings,Deposit,Credit,1467.45,81180.52,Branch,Successful
+TXN-00274,2025-12-22,CUST-0073,ACC-0144,Nagpur Main,Current,UPI Payment,Debit,3540.2,171606.07,Mobile,Successful
+TXN-00275,2025-12-23,CUST-0005,ACC-0082,Nashik Road,Savings,Transfer,Credit,2185.42,117666.83,ATM,Successful
+TXN-00276,2025-12-24,CUST-0086,ACC-0115,Nashik Road,Savings,Transfer,Credit,1662.43,22187.95,Internet Banking,Successful
+TXN-00277,2025-12-25,CUST-0068,ACC-0046,Mumbai Fort,Current,Transfer,Credit,5383.43,159489.1,Branch,Successful
+TXN-00278,2025-12-27,CUST-0002,ACC-0154,Pune Central,Savings,Bill Payment,Debit,1496.18,88833.84,Internet Banking,Successful
+TXN-00279,2025-12-28,CUST-0012,ACC-0100,Nashik Road,Savings,Deposit,Credit,435.03,26782.56,Mobile,Successful
+TXN-00280,2025-12-29,CUST-0057,ACC-0125,Nagpur Main,Current,Deposit,Credit,950.9,28755.19,Mobile,Successful
+TXN-00281,2025-12-31,CUST-0090,ACC-0074,Pune Central,Current,Withdrawal,Debit,2810.04,124224.81,ATM,Successful
+TXN-00282,2026-01-01,CUST-0103,ACC-0138,Nagpur Main,Savings,Transfer,Debit,2480.98,9955.99,ATM,Successful
+TXN-00283,2026-01-02,CUST-0054,ACC-0012,Mumbai Fort,Current,Bill Payment,Debit,516.13,52656.99,Mobile,Successful
+TXN-00284,2026-01-04,CUST-0037,ACC-0019,Nashik Road,Savings,Transfer,Debit,1012.85,26452.08,Internet Banking,Successful
+TXN-00285,2026-01-05,CUST-0121,ACC-0081,Pune Central,Savings,Transfer,Debit,1135.27,80232.32,Mobile,Successful
+TXN-00286,2026-01-06,CUST-0057,ACC-0117,Nashik Road,Current,UPI Payment,Debit,1349.68,75462.15,Branch,Successful
+TXN-00287,2026-01-08,CUST-0040,ACC-0129,Pune Central,Savings,Deposit,Credit,601.41,94654.94,Branch,Successful
+TXN-00288,2026-01-09,CUST-0055,ACC-0070,Mumbai Fort,Current,Transfer,Debit,1093.68,51415.08,Branch,Successful
+TXN-00289,2026-01-10,CUST-0002,ACC-0104,Nashik Road,Savings,Transfer,Debit,1009.4,7219.78,Mobile,Successful
+TXN-00290,2026-01-11,CUST-0038,ACC-0088,Pune Central,Current,Transfer,Debit,3351.71,111167.92,ATM,Successful
+TXN-00291,2026-01-13,CUST-0064,ACC-0153,Mumbai Fort,Savings,UPI Payment,Debit,3454.03,68208.66,Branch,Successful
+TXN-00292,2026-01-14,CUST-0114,ACC-0105,Nashik Road,Savings,Withdrawal,Debit,1608.97,117763.3,ATM,Pending
+TXN-00293,2026-01-15,CUST-0092,ACC-0067,Pune Central,Savings,UPI Payment,Debit,1321.3,20897.05,Branch,Successful
+TXN-00294,2026-01-17,CUST-0097,ACC-0155,Mumbai Fort,Savings,Withdrawal,Debit,2022.2,3959.26,Mobile,Successful
+TXN-00295,2026-01-18,CUST-0068,ACC-0018,Mumbai Fort,Current,Transfer,Debit,940.81,45820.52,Mobile,Successful
+TXN-00296,2026-01-19,CUST-0014,ACC-0157,Nashik Road,Savings,Transfer,Credit,722.37,82993.7,Branch,Successful
+TXN-00297,2026-01-21,CUST-0049,ACC-0025,Nagpur Main,Savings,UPI Payment,Debit,852.2,71841.85,Branch,Successful
+TXN-00298,2026-01-22,CUST-0124,ACC-0046,Nagpur Main,Savings,Transfer,Credit,1088.06,146139.01,Mobile,Successful
+TXN-00299,2026-01-23,CUST-0006,ACC-0131,Pune Central,Savings,Withdrawal,Debit,712.81,68944.02,Internet Banking,Successful
+TXN-00300,2026-01-24,CUST-0110,ACC-0117,Pune Central,Current,Deposit,Credit,2058.32,96183.75,Mobile,Successful
+TXN-00301,2026-01-26,CUST-0085,ACC-0155,Pune Central,Savings,Withdrawal,Debit,3241.44,107442.53,Internet Banking,Successful
+TXN-00302,2026-01-27,CUST-0036,ACC-0120,Nashik Road,Salary,UPI Payment,Debit,507.92,5396.9,Branch,Successful
+TXN-00303,2026-01-28,CUST-0097,ACC-0102,Pune Central,Savings,Deposit,Credit,1844.76,93451.31,Internet Banking,Successful
+TXN-00304,2026-01-30,CUST-0104,ACC-0056,Pune Central,Savings,UPI Payment,Debit,1516.33,63052.38,Internet Banking,Successful
+TXN-00305,2026-01-31,CUST-0006,ACC-0001,Nagpur Main,Savings,Transfer,Credit,2376.08,76698.5,ATM,Successful
+TXN-00306,2026-02-01,CUST-0014,ACC-0020,Nagpur Main,Savings,Deposit,Credit,1789.42,19401.3,Internet Banking,Successful
+TXN-00307,2026-02-03,CUST-0083,ACC-0048,Nagpur Main,Current,Withdrawal,Debit,565.17,141233.47,Mobile,Successful
+TXN-00308,2026-02-04,CUST-0124,ACC-0007,Mumbai Fort,Salary,Transfer,Credit,658.58,169719.16,ATM,Successful
+TXN-00309,2026-02-05,CUST-0003,ACC-0081,Nashik Road,Current,Withdrawal,Debit,1851.11,5474.98,Mobile,Successful
+TXN-00310,2026-02-06,CUST-0083,ACC-0124,Nashik Road,Savings,Deposit,Credit,4117.6,108845.04,ATM,Successful
+TXN-00311,2026-02-08,CUST-0017,ACC-0154,Pune Central,Savings,Bill Payment,Debit,307.55,137846.17,Internet Banking,Successful
+TXN-00312,2026-02-09,CUST-0081,ACC-0078,Nashik Road,Savings,Bill Payment,Debit,2384.11,52338.15,ATM,Successful
+TXN-00313,2026-02-10,CUST-0078,ACC-0140,Nashik Road,Savings,Deposit,Credit,4683.02,142078.67,Mobile,Successful
+TXN-00314,2026-02-12,CUST-0012,ACC-0157,Mumbai Fort,Current,Withdrawal,Debit,1599.71,114375.38,ATM,Successful
+TXN-00315,2026-02-13,CUST-0085,ACC-0137,Nagpur Main,Savings,Withdrawal,Debit,2807.82,167355.53,Internet Banking,Successful
+TXN-00316,2026-02-14,CUST-0112,ACC-0074,Nashik Road,Savings,Bill Payment,Debit,1030.24,176609.36,Branch,Successful
+TXN-00317,2026-02-16,CUST-0108,ACC-0052,Nashik Road,Current,Bill Payment,Debit,1643.37,9058.78,Branch,Successful
+TXN-00318,2026-02-17,CUST-0004,ACC-0156,Nashik Road,Current,Bill Payment,Debit,494.36,80921.39,ATM,Successful
+TXN-00319,2026-02-18,CUST-0031,ACC-0039,Nagpur Main,Savings,UPI Payment,Debit,277.14,99137.32,ATM,Successful
+TXN-00320,2026-02-19,CUST-0030,ACC-0066,Nashik Road,Savings,Bill Payment,Debit,3843.78,27693.67,Branch,Successful
+TXN-00321,2026-02-21,CUST-0057,ACC-0012,Mumbai Fort,Savings,Withdrawal,Debit,822.22,61527.02,Branch,Successful
+TXN-00322,2026-02-22,CUST-0018,ACC-0127,Nagpur Main,Savings,Deposit,Credit,1255.86,177795.07,Internet Banking,Successful
+TXN-00323,2026-02-23,CUST-0106,ACC-0104,Nashik Road,Savings,Bill Payment,Debit,596.36,4397.14,Branch,Successful
+TXN-00324,2026-02-25,CUST-0097,ACC-0014,Nagpur Main,Savings,UPI Payment,Debit,585.24,82272.67,Internet Banking,Successful
+TXN-00325,2026-02-26,CUST-0101,ACC-0036,Pune Central,Current,UPI Payment,Debit,1573.3,151913.85,Internet Banking,Successful
+TXN-00326,2026-02-27,CUST-0025,ACC-0089,Mumbai Fort,Current,Withdrawal,Debit,1008.62,59316.38,Mobile,Successful
+TXN-00327,2026-03-01,CUST-0002,ACC-0086,Nagpur Main,Savings,Withdrawal,Debit,2446.41,87144.03,ATM,Successful
+TXN-00328,2026-03-02,CUST-0113,ACC-0128,Nashik Road,Savings,Deposit,Credit,2596.79,176081.17,ATM,Successful
+TXN-00329,2026-03-03,CUST-0036,ACC-0043,Nagpur Main,Savings,Deposit,Credit,2337.13,86265.52,Mobile,Successful
+TXN-00330,2026-03-04,CUST-0082,ACC-0148,Pune Central,Savings,Transfer,Debit,2188.3,24869.45,Mobile,Successful
+TXN-00331,2026-03-06,CUST-0113,ACC-0071,Pune Central,Savings,Transfer,Credit,6388.24,10732.29,Internet Banking,Successful
+TXN-00332,2026-03-07,CUST-0005,ACC-0131,Nagpur Main,Savings,Withdrawal,Debit,769.64,170256.86,ATM,Failed
+TXN-00333,2026-03-08,CUST-0001,ACC-0038,Mumbai Fort,Savings,Withdrawal,Debit,1730.3,48946.98,Mobile,Successful
+TXN-00334,2026-03-10,CUST-0001,ACC-0006,Nashik Road,Savings,UPI Payment,Debit,4474.51,91475.41,ATM,Successful
+TXN-00335,2026-03-11,CUST-0020,ACC-0009,Mumbai Fort,Savings,Transfer,Credit,4972.27,17690.27,ATM,Pending
+TXN-00336,2026-03-12,CUST-0007,ACC-0060,Mumbai Fort,Savings,UPI Payment,Debit,579.75,77122.44,Mobile,Successful
+TXN-00337,2026-03-14,CUST-0102,ACC-0152,Nagpur Main,Salary,UPI Payment,Debit,1408.27,167523.84,Mobile,Successful
+TXN-00338,2026-03-15,CUST-0076,ACC-0008,Pune Central,Savings,Withdrawal,Debit,5358.81,91180.72,Internet Banking,Successful
+TXN-00339,2026-03-16,CUST-0122,ACC-0059,Nagpur Main,Savings,Withdrawal,Debit,2714.77,174847.62,Internet Banking,Successful
+TXN-00340,2026-03-17,CUST-0100,ACC-0018,Nagpur Main,Salary,UPI Payment,Debit,2113.73,47702.16,ATM,Successful
+TXN-00341,2026-03-19,CUST-0120,ACC-0149,Nashik Road,Savings,Bill Payment,Debit,1519.07,91561.33,Branch,Successful
+TXN-00342,2026-03-20,CUST-0030,ACC-0108,Mumbai Fort,Savings,Withdrawal,Debit,1330.03,154926.25,Internet Banking,Successful
+TXN-00343,2026-03-21,CUST-0036,ACC-0122,Pune Central,Salary,Bill Payment,Debit,2276.91,81513.05,Internet Banking,Successful
+TXN-00344,2026-03-23,CUST-0106,ACC-0114,Nashik Road,Savings,Transfer,Debit,1477.49,51388.5,Mobile,Successful
+TXN-00345,2026-03-24,CUST-0031,ACC-0105,Mumbai Fort,Savings,UPI Payment,Debit,1747.49,154202.35,Internet Banking,Successful
+TXN-00346,2026-03-25,CUST-0008,ACC-0124,Pune Central,Savings,Withdrawal,Debit,1925.38,71095.27,Mobile,Successful
+TXN-00347,2026-03-27,CUST-0083,ACC-0002,Mumbai Fort,Savings,UPI Payment,Debit,1051.05,96234.11,Mobile,Successful
+TXN-00348,2026-03-28,CUST-0100,ACC-0138,Nagpur Main,Savings,UPI Payment,Debit,2767.51,175810.08,ATM,Successful
+TXN-00349,2026-03-29,CUST-0121,ACC-0118,Mumbai Fort,Savings,Deposit,Credit,18608.91,34787.27,Branch,Successful
+TXN-00350,2026-03-30,CUST-0116,ACC-0118,Pune Central,Savings,Deposit,Credit,436.34,55300.01,Mobile,Successful
+TXN-00351,2026-04-01,CUST-0015,ACC-0063,Nashik Road,Savings,Transfer,Debit,2343.05,7045.92,ATM,Successful
+TXN-00352,2026-04-02,CUST-0096,ACC-0128,Pune Central,Savings,Deposit,Credit,984.22,71443.03,ATM,Failed
+TXN-00353,2026-04-03,CUST-0105,ACC-0061,Nagpur Main,Savings,Withdrawal,Debit,2869.58,37232.74,ATM,Successful
+TXN-00354,2026-04-05,CUST-0087,ACC-0008,Nagpur Main,Savings,Transfer,Debit,1876.65,122886.24,Internet Banking,Successful
+TXN-00355,2026-04-06,CUST-0102,ACC-0145,Nagpur Main,Current,UPI Payment,Debit,3325.86,33865.88,ATM,Successful
+TXN-00356,2026-04-07,CUST-0104,ACC-0038,Nagpur Main,Savings,UPI Payment,Debit,4630.43,121954.08,Mobile,Successful
+TXN-00357,2026-04-09,CUST-0056,ACC-0017,Pune Central,Savings,Deposit,Credit,2108.93,48530.36,Mobile,Successful
+TXN-00358,2026-04-10,CUST-0005,ACC-0099,Pune Central,Savings,UPI Payment,Debit,4472.23,64906.38,Mobile,Successful
+TXN-00359,2026-04-11,CUST-0057,ACC-0038,Mumbai Fort,Savings,Deposit,Credit,277.15,63771.63,Mobile,Pending
+TXN-00360,2026-04-12,CUST-0026,ACC-0137,Mumbai Fort,Savings,Bill Payment,Debit,6453.4,129440.19,Branch,Successful
+TXN-00361,2026-04-14,CUST-0015,ACC-0071,Nagpur Main,Savings,UPI Payment,Debit,2440.72,84771.9,ATM,Successful
+TXN-00362,2026-04-15,CUST-0016,ACC-0001,Nashik Road,Savings,UPI Payment,Debit,4282.42,65991.85,ATM,Successful
+TXN-00363,2026-04-16,CUST-0087,ACC-0152,Nashik Road,Salary,Withdrawal,Debit,681.37,153693.16,Internet Banking,Successful
+TXN-00364,2026-04-18,CUST-0063,ACC-0082,Nagpur Main,Salary,UPI Payment,Debit,930.19,103593.19,Branch,Successful
+TXN-00365,2026-04-19,CUST-0067,ACC-0042,Nashik Road,Savings,Deposit,Credit,2031.95,39668.8,Mobile,Successful
+TXN-00366,2026-04-20,CUST-0093,ACC-0108,Mumbai Fort,Savings,Transfer,Credit,1783.57,162166.29,ATM,Successful
+TXN-00367,2026-04-22,CUST-0068,ACC-0085,Mumbai Fort,Savings,Transfer,Credit,2267.55,62663.08,ATM,Successful
+TXN-00368,2026-04-23,CUST-0079,ACC-0005,Nashik Road,Savings,Withdrawal,Debit,4305.34,8457.82,Internet Banking,Successful
+TXN-00369,2026-04-24,CUST-0011,ACC-0121,Pune Central,Savings,Deposit,Credit,440.46,89786.14,ATM,Successful
+TXN-00370,2026-04-25,CUST-0106,ACC-0064,Nashik Road,Current,Bill Payment,Debit,3940.47,23622.94,Mobile,Successful
+TXN-00371,2026-04-27,CUST-0056,ACC-0112,Nashik Road,Current,Withdrawal,Debit,1820.06,44066.26,Branch,Successful
+TXN-00372,2026-04-28,CUST-0020,ACC-0143,Nashik Road,Current,Bill Payment,Debit,1536.06,134859.29,ATM,Successful
+TXN-00373,2026-04-29,CUST-0101,ACC-0098,Nashik Road,Savings,Transfer,Debit,557.3,24839.2,Mobile,Successful
+TXN-00374,2026-05-01,CUST-0092,ACC-0107,Nagpur Main,Salary,Withdrawal,Debit,2703.87,145539.54,Branch,Successful
+TXN-00375,2026-05-02,CUST-0007,ACC-0041,Nagpur Main,Savings,UPI Payment,Debit,262.1,168737.95,Mobile,Successful
+TXN-00376,2026-05-03,CUST-0024,ACC-0038,Nashik Road,Savings,Deposit,Credit,3037.27,109765.98,Internet Banking,Successful
+TXN-00377,2026-05-05,CUST-0002,ACC-0066,Mumbai Fort,Savings,Bill Payment,Debit,548.02,128299.12,Internet Banking,Successful
+TXN-00378,2026-05-06,CUST-0034,ACC-0136,Pune Central,Salary,Bill Payment,Debit,1887.04,128875.21,ATM,Successful
+TXN-00379,2026-05-07,CUST-0013,ACC-0084,Nagpur Main,Savings,Withdrawal,Debit,1643.63,178716.22,Branch,Successful
+TXN-00380,2026-05-08,CUST-0089,ACC-0056,Nagpur Main,Current,Withdrawal,Debit,4608.37,62464.58,Branch,Successful
+TXN-00381,2026-05-10,CUST-0065,ACC-0124,Nashik Road,Savings,Deposit,Credit,1567.25,30569.89,Branch,Successful
+TXN-00382,2026-05-11,CUST-0122,ACC-0136,Nagpur Main,Salary,UPI Payment,Debit,1037.62,94171.35,Mobile,Successful
+TXN-00383,2026-05-12,CUST-0093,ACC-0144,Nagpur Main,Savings,UPI Payment,Debit,1205.58,96685.09,ATM,Successful
+TXN-00384,2026-05-14,CUST-0076,ACC-0048,Nagpur Main,Savings,Withdrawal,Debit,5005.57,33257.38,Mobile,Successful
+TXN-00385,2026-05-15,CUST-0064,ACC-0113,Nashik Road,Salary,Deposit,Credit,2776.75,110940.03,Branch,Successful
+TXN-00386,2026-05-16,CUST-0007,ACC-0094,Pune Central,Savings,Deposit,Credit,1328.09,4021.26,Mobile,Successful
+TXN-00387,2026-05-18,CUST-0009,ACC-0072,Pune Central,Savings,Deposit,Credit,1496.44,167088.81,Branch,Successful
+TXN-00388,2026-05-19,CUST-0077,ACC-0064,Pune Central,Savings,UPI Payment,Debit,516.08,48726.51,Branch,Successful
+TXN-00389,2026-05-20,CUST-0001,ACC-0019,Mumbai Fort,Savings,UPI Payment,Debit,2467.05,8561.5,Internet Banking,Successful
+TXN-00390,2026-05-21,CUST-0006,ACC-0044,Nashik Road,Savings,Deposit,Credit,442.37,20822.53,ATM,Successful
+TXN-00391,2026-05-23,CUST-0028,ACC-0088,Mumbai Fort,Savings,Bill Payment,Debit,3299.21,44384.44,Mobile,Successful
+TXN-00392,2026-05-24,CUST-0110,ACC-0141,Pune Central,Savings,Deposit,Credit,2003.99,50392.25,Branch,Successful
+TXN-00393,2026-05-25,CUST-0057,ACC-0138,Pune Central,Current,Withdrawal,Debit,12204.52,7356.58,Mobile,Successful
+TXN-00394,2026-05-27,CUST-0088,ACC-0030,Nagpur Main,Savings,Transfer,Credit,749.86,51364.83,Mobile,Successful
+TXN-00395,2026-05-28,CUST-0052,ACC-0109,Nagpur Main,Savings,Bill Payment,Debit,1665.48,35940.1,Internet Banking,Successful
+TXN-00396,2026-05-29,CUST-0022,ACC-0014,Mumbai Fort,Savings,UPI Payment,Debit,7620.75,69083.84,Internet Banking,Successful
+TXN-00397,2026-05-31,CUST-0047,ACC-0108,Nagpur Main,Savings,Deposit,Credit,4689.64,70252.44,Branch,Successful
+TXN-00398,2026-06-01,CUST-0012,ACC-0055,Nashik Road,Savings,Deposit,Credit,1035.9,62012.88,Internet Banking,Successful
+TXN-00399,2026-06-02,CUST-0096,ACC-0072,Nagpur Main,Salary,Withdrawal,Debit,2162.83,60034.41,Mobile,Successful
+TXN-00400,2026-06-03,CUST-0023,ACC-0115,Nagpur Main,Salary,Withdrawal,Debit,1810.94,17517.03,Mobile,Successful
+TXN-00401,2026-06-05,CUST-0047,ACC-0068,Nashik Road,Savings,UPI Payment,Debit,2265.53,5999.08,ATM,Successful
+TXN-00402,2026-06-06,CUST-0122,ACC-0129,Mumbai Fort,Savings,Bill Payment,Debit,1033.86,37577.4,Mobile,Successful
+TXN-00403,2026-06-07,CUST-0074,ACC-0085,Nashik Road,Savings,Withdrawal,Debit,1683.35,136561.92,Internet Banking,Successful
+TXN-00404,2026-06-09,CUST-0057,ACC-0159,Mumbai Fort,Savings,UPI Payment,Debit,503.49,178359.54,Mobile,Successful
+TXN-00405,2026-06-10,CUST-0068,ACC-0102,Mumbai Fort,Savings,Transfer,Credit,2014.44,167241.92,Branch,Successful
+TXN-00406,2026-06-11,CUST-0098,ACC-0048,Nashik Road,Savings,Transfer,Credit,2591.56,91503.15,Internet Banking,Successful
+TXN-00407,2026-06-13,CUST-0032,ACC-0124,Nashik Road,Savings,Transfer,Debit,1507.28,96430.56,Branch,Failed
+TXN-00408,2026-06-14,CUST-0079,ACC-0065,Nashik Road,Savings,Deposit,Credit,496.69,57652.81,Mobile,Successful
+TXN-00409,2026-06-15,CUST-0109,ACC-0085,Mumbai Fort,Savings,UPI Payment,Debit,3987.12,139648.19,ATM,Successful
+TXN-00410,2026-06-16,CUST-0071,ACC-0022,Mumbai Fort,Savings,Deposit,Credit,2420.24,138009.07,Branch,Successful
+TXN-00411,2026-06-18,CUST-0056,ACC-0019,Pune Central,Savings,Deposit,Credit,1011.5,152202.62,Internet Banking,Pending
+TXN-00412,2026-06-19,CUST-0018,ACC-0092,Nashik Road,Savings,Withdrawal,Debit,1444.5,161347.57,ATM,Successful
+TXN-00413,2026-06-20,CUST-0031,ACC-0030,Nashik Road,Current,Withdrawal,Debit,544.28,79031.34,ATM,Successful
+TXN-00414,2026-06-22,CUST-0118,ACC-0159,Nagpur Main,Savings,Deposit,Credit,796.06,138387.29,Internet Banking,Successful
+TXN-00415,2026-06-23,CUST-0068,ACC-0137,Nashik Road,Savings,Deposit,Credit,1175.86,145442.17,Internet Banking,Successful
+TXN-00416,2026-06-24,CUST-0038,ACC-0112,Mumbai Fort,Savings,Bill Payment,Debit,4830.65,56560.04,ATM,Successful
+TXN-00417,2026-06-26,CUST-0052,ACC-0117,Pune Central,Current,UPI Payment,Debit,1083.98,167369.74,Mobile,Successful
+TXN-00418,2026-06-27,CUST-0072,ACC-0095,Pune Central,Savings,Deposit,Credit,3017.46,18339.96,Branch,Successful
+TXN-00419,2026-06-28,CUST-0067,ACC-0010,Mumbai Fort,Current,Withdrawal,Debit,1175.38,178977.05,Internet Banking,Successful
+TXN-00420,2026-06-30,CUST-0087,ACC-0063,Mumbai Fort,Salary,Transfer,Debit,2204.72,138961.19,Internet Banking,Successful
